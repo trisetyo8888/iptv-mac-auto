@@ -7139,7 +7139,7 @@ http://localhost/ch/2455418_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141382_
-#EXTINF:-1 tvg-id="1141417" tvg-name="LIVE EVENT 01 - 1:30pm Huni v TKV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 01 - 1:30pm Huni v TKV
+#EXTINF:-1 tvg-id="1141417" tvg-name="LIVE EVENT 01 - 8:30am ONE Friday Fights 182 Dedduanglek v Dotsenko" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 01 - 8:30am ONE Friday Fights 182 Dedduanglek v Dotsenko
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141417_
@@ -7147,27 +7147,27 @@ http://localhost/ch/1141417_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141416_
-#EXTINF:-1 tvg-id="1141415" tvg-name="LIVE EVENT 03 - NO EVENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 03 - NO EVENT
+#EXTINF:-1 tvg-id="1141415" tvg-name="LIVE EVENT 03 - 6pm Fury v Joshua" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 03 - 6pm Fury v Joshua
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141415_
-#EXTINF:-1 tvg-id="1141414" tvg-name="LIVE EVENT 04 - NO EVENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 04 - NO EVENT
+#EXTINF:-1 tvg-id="1141414" tvg-name="LIVE EVENT 04 - (HD) Fury v Joshua" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 04 - (HD) Fury v Joshua
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141414_
-#EXTINF:-1 tvg-id="1141413" tvg-name="LIVE EVENT 05 - NO EVENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 05 - NO EVENT
+#EXTINF:-1 tvg-id="1141413" tvg-name="LIVE EVENT 05 - 7pm BKFC 97 Henry v Collard" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 05 - 7pm BKFC 97 Henry v Collard
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141413_
-#EXTINF:-1 tvg-id="1141412" tvg-name="LIVE EVENT 06 - NO EVENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 06 - NO EVENT
+#EXTINF:-1 tvg-id="1141412" tvg-name="LIVE EVENT 06 - 8pm GCW Home for the Hellidays" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 06 - 8pm GCW Home for the Hellidays
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141412_
-#EXTINF:-1 tvg-id="1141411" tvg-name="LIVE EVENT 07 - NO EVENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 07 - NO EVENT
+#EXTINF:-1 tvg-id="1141411" tvg-name="LIVE EVENT 07 - 9pm Gamebred FC" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 07 - 9pm Gamebred FC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141411_
-#EXTINF:-1 tvg-id="1141410" tvg-name="LIVE EVENT 08 - NO EVENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 08 - NO EVENT
+#EXTINF:-1 tvg-id="1141410" tvg-name="LIVE EVENT 08 - 7:30pm USAC Night of Champions" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 08 - 7:30pm USAC Night of Champions
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141410_
@@ -7507,19 +7507,19 @@ http://localhost/ch/1972846_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1972847_
-#EXTINF:-1 tvg-id="1972796" tvg-name="Kouame, Moise vs Basile, Pierluigi @ Dec 9 14:00 PM - Next Gen ATP Finals :Tennis  01" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Kouame, Moise vs Basile, Pierluigi @ Dec 9 14:00 PM - Next Gen ATP Finals :Tennis  01
+#EXTINF:-1 tvg-id="1972796" tvg-name="Sakamoto, Rei vs Basile, Pierluigi @ Dec 10 14:00 PM - Next Gen ATP Finals :Tennis  01" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Sakamoto, Rei vs Basile, Pierluigi @ Dec 10 14:00 PM - Next Gen ATP Finals :Tennis  01
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1972796_
-#EXTINF:-1 tvg-id="1972797" tvg-name="Sakamoto, Rei vs Kumstat, Jan @ Dec 9 15:10 PM - Next Gen ATP Finals :Tennis  02" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Sakamoto, Rei vs Kumstat, Jan @ Dec 9 15:10 PM - Next Gen ATP Finals :Tennis  02
+#EXTINF:-1 tvg-id="1972797" tvg-name="Kouame, Moise vs Kumstat, Jan @ Dec 10 15:10 PM - Next Gen ATP Finals :Tennis  02" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Kouame, Moise vs Kumstat, Jan @ Dec 10 15:10 PM - Next Gen ATP Finals :Tennis  02
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1972797_
-#EXTINF:-1 tvg-id="1972798" tvg-name="Cina, Federico vs Blanch, Darwin @ Dec 9 19:30 PM - Next Gen ATP Finals :Tennis  03" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Cina, Federico vs Blanch, Darwin @ Dec 9 19:30 PM - Next Gen ATP Finals :Tennis  03
+#EXTINF:-1 tvg-id="1972798" tvg-name="Cina, Federico vs Schwaerzler, Joel @ Dec 10 19:30 PM - Next Gen ATP Finals :Tennis  03" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Cina, Federico vs Schwaerzler, Joel @ Dec 10 19:30 PM - Next Gen ATP Finals :Tennis  03
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1972798_
-#EXTINF:-1 tvg-id="1972799" tvg-name="Landaluce, Martin vs Schwaerzler, Joel @ Dec 9 20:40 PM - Next Gen ATP Finals :Tennis  04" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Landaluce, Martin vs Schwaerzler, Joel @ Dec 9 20:40 PM - Next Gen ATP Finals :Tennis  04
+#EXTINF:-1 tvg-id="1972799" tvg-name="Landaluce, Martin vs Blanch, Darwin @ Dec 10 20:40 PM - Next Gen ATP Finals :Tennis  04" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Landaluce, Martin vs Blanch, Darwin @ Dec 10 20:40 PM - Next Gen ATP Finals :Tennis  04
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1972799_
@@ -20131,83 +20131,83 @@ http://localhost/ch/1314086_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1314087_
-#EXTINF:-1 tvg-id="830068" tvg-name="UEFA | 01 - Real Betis vs Como 5:45 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 01 - Real Betis vs Como 5:45 PM
+#EXTINF:-1 tvg-id="830068" tvg-name="UEFA - 01 AZ Alkmaar vs Sturm Graz 5:45 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 01 AZ Alkmaar vs Sturm Graz 5:45 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830068_
-#EXTINF:-1 tvg-id="830067" tvg-name="UEFA | 02 - Slovan Bratislava vs Shakhtar Donetsk 5:45 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 02 - Slovan Bratislava vs Shakhtar Donetsk 5:45 PM
+#EXTINF:-1 tvg-id="830067" tvg-name="UEFA - 02 Anderlecht vs Hoffenheim 5:45 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 02 Anderlecht vs Hoffenheim 5:45 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830067_
-#EXTINF:-1 tvg-id="830066" tvg-name="UEFA | 03 - Arsenal vs Real Madrid 8:00 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 03 - Arsenal vs Real Madrid 8:00 PM
+#EXTINF:-1 tvg-id="830066" tvg-name="UEFA - 03 Ararat-Armenia vs NEC Nijmegen 5:45 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 03 Ararat-Armenia vs NEC Nijmegen 5:45 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830066_
-#EXTINF:-1 tvg-id="830065" tvg-name="UEFA | 04 - Borussia Dortmund vs Inter Milan 8:00 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 04 - Borussia Dortmund vs Inter Milan 8:00 PM
+#EXTINF:-1 tvg-id="830065" tvg-name="UEFA - 04 Celje vs Olympiakos 5:45 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 04 Celje vs Olympiakos 5:45 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830065_
-#EXTINF:-1 tvg-id="830064" tvg-name="UEFA | 05 - LASK vs Fenerbahçe 8:00 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 05 - LASK vs Fenerbahçe 8:00 PM
+#EXTINF:-1 tvg-id="830064" tvg-name="UEFA - 05 Hapoel Be'er Sheva vs Juventus 5:45 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 05 Hapoel Be'er Sheva vs Juventus 5:45 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830064_
-#EXTINF:-1 tvg-id="830063" tvg-name="UEFA | 06 - Lens vs Bodø / Glimt 8:00 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 06 - Lens vs Bodø / Glimt 8:00 PM
+#EXTINF:-1 tvg-id="830063" tvg-name="UEFA - 06 Jagiellonia Białystok vs Crystal Palace 5:45 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 06 Jagiellonia Białystok vs Crystal Palace 5:45 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830063_
-#EXTINF:-1 tvg-id="830062" tvg-name="UEFA | 07 - Liverpool vs Porto 8:00 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 07 - Liverpool vs Porto 8:00 PM
+#EXTINF:-1 tvg-id="830062" tvg-name="UEFA - 07 Marseille vs Celta Vigo 5:45 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 07 Marseille vs Celta Vigo 5:45 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830062_
-#EXTINF:-1 tvg-id="830061" tvg-name="UEFA | 08 - PSV vs Atlético Madrid 8:00 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 08 - PSV vs Atlético Madrid 8:00 PM
+#EXTINF:-1 tvg-id="830061" tvg-name="UEFA - 08 Omonia Nicosia vs Celtic 5:45 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 08 Omonia Nicosia vs Celtic 5:45 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830061_
-#EXTINF:-1 tvg-id="830060" tvg-name="UEFA | 09 - Stuttgart vs Lille 8:00 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 09 - Stuttgart vs Lille 8:00 PM
+#EXTINF:-1 tvg-id="830060" tvg-name="UEFA - 09 Rennes vs Dinamo Zagreb 5:45 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 09 Rennes vs Dinamo Zagreb 5:45 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830060_
-#EXTINF:-1 tvg-id="830059" tvg-name="UEFA | 10 - UCL GOALS SHOW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 10 - UCL GOALS SHOW
+#EXTINF:-1 tvg-id="830059" tvg-name="UEFA - 10 AC Milan vs Sunderland 8:00 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 10 AC Milan vs Sunderland 8:00 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830059_
-#EXTINF:-1 tvg-id="830058" tvg-name="UEFA | 11 - Hoffenheim vs Sturm Graz 20:00pm" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 11 - Hoffenheim vs Sturm Graz 20:00pm
+#EXTINF:-1 tvg-id="830058" tvg-name="UEFA - 11 Bayer 04 Leverkusen vs Beşiktaş 8:00 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 11 Bayer 04 Leverkusen vs Beşiktaş 8:00 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830058_
-#EXTINF:-1 tvg-id="830057" tvg-name="UEFA | 12 - Juventus vs Omonia Nicosia 20:00pm" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 12 - Juventus vs Omonia Nicosia 20:00pm
+#EXTINF:-1 tvg-id="830057" tvg-name="UEFA - 12 Benfica vs OFI Crete 8:00 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 12 Benfica vs OFI Crete 8:00 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830057_
-#EXTINF:-1 tvg-id="830056" tvg-name="UEFA | 13 - NEC Nijmegen vs Rennes 20:00pm" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 13 - NEC Nijmegen vs Rennes 20:00pm
+#EXTINF:-1 tvg-id="830056" tvg-name="UEFA - 13 Bournemouth vs Viktoria Plzeň 8:00 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 13 Bournemouth vs Viktoria Plzeň 8:00 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830056_
-#EXTINF:-1 tvg-id="830055" tvg-name="UEFA | 14 - OFI Crete vs Anderlecht 20:00pm" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 14 - OFI Crete vs Anderlecht 20:00pm
+#EXTINF:-1 tvg-id="830055" tvg-name="UEFA - 14 Lech Poznań vs Ferencváros 8:00 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 14 Lech Poznań vs Ferencváros 8:00 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830055_
-#EXTINF:-1 tvg-id="830054" tvg-name="UEFA | 15 - Olympique Lyonnais vs Lillestrøm 20:00pm" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 15 - Olympique Lyonnais vs Lillestrøm 20:00pm
+#EXTINF:-1 tvg-id="830054" tvg-name="UEFA - 15 Levski Sofia vs Lillestrøm 8:00 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 15 Levski Sofia vs Lillestrøm 8:00 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830054_
-#EXTINF:-1 tvg-id="830053" tvg-name="UEFA | 16 - Sparta Prague vs AZ Alkmaar 20:00pm" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 16 - Sparta Prague vs AZ Alkmaar 20:00pm
+#EXTINF:-1 tvg-id="830053" tvg-name="UEFA - 16 Olympique Lyonnais vs Union Saint-Gilloise 8:00 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 16 Olympique Lyonnais vs Union Saint-Gilloise 8:00 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830053_
-#EXTINF:-1 tvg-id="830052" tvg-name="UEFA | 17 - Sunderland vs Jagiellonia Białystok 20:00pm" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 17 - Sunderland vs Jagiellonia Białystok 20:00pm
+#EXTINF:-1 tvg-id="830052" tvg-name="UEFA - 17 Real Sociedad vs Torreense 8:00 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 17 Real Sociedad vs Torreense 8:00 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830052_
-#EXTINF:-1 tvg-id="830051" tvg-name="UEFA | 18 - Torreense vs Celtic 20:00pm" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 18 - Torreense vs Celtic 20:00pm
+#EXTINF:-1 tvg-id="830051" tvg-name="UEFA - 18 Red Bull Salzburg vs Sparta Prague 8:00 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 18 Red Bull Salzburg vs Sparta Prague 8:00 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830051_
-#EXTINF:-1 tvg-id="830050" tvg-name="UEFA | 19 - Kairat vs Mjällby 15:30pm" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 19 - Kairat vs Mjällby 15:30pm
+#EXTINF:-1 tvg-id="830050" tvg-name="UEFA - 19 Kairat vs Universitatea Craiova 3:30 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 19 Kairat vs Universitatea Craiova 3:30 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830050_
-#EXTINF:-1 tvg-id="830049" tvg-name="UEFA | 20 - Ajax vs Thun 17:45pm" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 20 - Ajax vs Thun 17:45pm
+#EXTINF:-1 tvg-id="830049" tvg-name="UEFA - 20 Brann vs Sporting Braga 5:45 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 20 Brann vs Sporting Braga 5:45 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830049_
@@ -20215,35 +20215,35 @@ http://localhost/ch/830049_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830048_
-#EXTINF:-1 tvg-id="830047" tvg-name="UEFA | 22 - Brighton & Hove Albion vs Universitatea Craiova 17:45pm" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 22 - Brighton & Hove Albion vs Universitatea Craiova 17:45pm
+#EXTINF:-1 tvg-id="830047" tvg-name="UEFA - 22 Freiburg vs Panathinaikos 5:45 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 22 Freiburg vs Panathinaikos 5:45 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830047_
-#EXTINF:-1 tvg-id="830046" tvg-name="UEFA | 23 - Egnatia Rrogozhinë vs Lincoln Red Imps 17:45pm" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 23 - Egnatia Rrogozhinë vs Lincoln Red Imps 17:45pm
+#EXTINF:-1 tvg-id="830046" tvg-name="UEFA - 23 Getafe vs Inter Club d'Escaldes 5:45 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 23 Getafe vs Inter Club d'Escaldes 5:45 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830046_
-#EXTINF:-1 tvg-id="830045" tvg-name="UEFA | 24 - Heart of Midlothian vs Monaco 17:45pm" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 24 - Heart of Midlothian vs Monaco 17:45pm
+#EXTINF:-1 tvg-id="830045" tvg-name="UEFA - 24 Iberia 1999 vs Red Star Belgrade 5:45 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 24 Iberia 1999 vs Red Star Belgrade 5:45 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830045_
-#EXTINF:-1 tvg-id="830044" tvg-name="UEFA | 25 - Iberia 1999 vs Getafe 17:45pm" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 25 - Iberia 1999 vs Getafe 17:45pm
+#EXTINF:-1 tvg-id="830044" tvg-name="UEFA - 25 KuPS vs CSKA Sofia 5:45 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 25 KuPS vs CSKA Sofia 5:45 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830044_
-#EXTINF:-1 tvg-id="830043" tvg-name="UEFA | 26 - Jablonec vs Lugano 17:45pm" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 26 - Jablonec vs Lugano 17:45pm
+#EXTINF:-1 tvg-id="830043" tvg-name="UEFA - 26 Lincoln Red Imps vs Midtjylland 5:45 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 26 Lincoln Red Imps vs Midtjylland 5:45 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830043_
-#EXTINF:-1 tvg-id="830042" tvg-name="UEFA | 27 - Kauno Žalgiris vs Riga 17:45pm" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 27 - Kauno Žalgiris vs Riga 17:45pm
+#EXTINF:-1 tvg-id="830042" tvg-name="UEFA - 27 Riga vs Atalanta 5:45 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 27 Riga vs Atalanta 5:45 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830042_
-#EXTINF:-1 tvg-id="830041" tvg-name="UEFA | 28 - Pafos vs Midtjylland 17:45pm" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 28 - Pafos vs Midtjylland 17:45pm
+#EXTINF:-1 tvg-id="830041" tvg-name="UEFA - 28 Trabzonspor vs Jablonec 5:45 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 28 Trabzonspor vs Jablonec 5:45 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830041_
-#EXTINF:-1 tvg-id="830040" tvg-name="UEFA | 29 - Borac Banja Luka vs Atalanta 20:00pm" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 29 - Borac Banja Luka vs Atalanta 20:00pm
+#EXTINF:-1 tvg-id="830040" tvg-name="UEFA - 29 AGF vs Twente 8:00 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 29 AGF vs Twente 8:00 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830040_
@@ -20255,7 +20255,7 @@ http://localhost/ch/830039_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830038_
-#EXTINF:-1 tvg-id="830037" tvg-name="UEFA | 32 - Gent vs Red Star Belgrade 20:00pm" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA | 32 - Gent vs Red Star Belgrade 20:00pm
+#EXTINF:-1 tvg-id="830037" tvg-name="UEFA - 32 Hajduk Split vs Nordsjælland 8:00 PM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png" group-title="UK┃ UEFA EVENTS",UEFA - 32 Hajduk Split vs Nordsjælland 8:00 PM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/830037_
@@ -41983,51 +41983,51 @@ http://localhost/ch/1365359_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1365360_
-#EXTINF:-1 tvg-id="1118739" tvg-name="Atlanta Hawks vs Boston Celtics @ Dec 8 7:00 PM :NBA  01" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Atlanta Hawks vs Boston Celtics @ Dec 8 7:00 PM :NBA  01
+#EXTINF:-1 tvg-id="1118739" tvg-name="Charlotte Hornets vs New York Knicks @ Dec 10 7:00 PM :NBA  01" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Charlotte Hornets vs New York Knicks @ Dec 10 7:00 PM :NBA  01
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118739_
-#EXTINF:-1 tvg-id="1118740" tvg-name="Memphis Grizzlies vs San Antonio Spurs @ Dec 8 9:30 PM :NBA  02" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Memphis Grizzlies vs San Antonio Spurs @ Dec 8 9:30 PM :NBA  02
+#EXTINF:-1 tvg-id="1118740" tvg-name="Orlando Magic vs Chicago Bulls  @ Dec 10 7:00 PM :NBA  02" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Orlando Magic vs Chicago Bulls  @ Dec 10 7:00 PM :NBA  02
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118740_
-#EXTINF:-1 tvg-id="1118741" tvg-name=":NBA  03" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  03
+#EXTINF:-1 tvg-id="1118741" tvg-name="Washington Wizards vs Indiana Pacers  @ Dec 10 7:00 PM :NBA  03" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Washington Wizards vs Indiana Pacers  @ Dec 10 7:00 PM :NBA  03
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118741_
-#EXTINF:-1 tvg-id="1118742" tvg-name=":NBA  04" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  04
+#EXTINF:-1 tvg-id="1118742" tvg-name="Philadelphia 76ers vs Detroit Pistons @ Dec 10 7:00 PM :NBA  04" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Philadelphia 76ers vs Detroit Pistons @ Dec 10 7:00 PM :NBA  04
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118742_
-#EXTINF:-1 tvg-id="1118743" tvg-name=":NBA  05" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  05
+#EXTINF:-1 tvg-id="1118743" tvg-name="Brooklyn Nets vs New Orleans Pelicans @ Dec 10 7:30 PM :NBA  05" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Brooklyn Nets vs New Orleans Pelicans @ Dec 10 7:30 PM :NBA  05
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118743_
-#EXTINF:-1 tvg-id="1118744" tvg-name=":NBA  06" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  06
+#EXTINF:-1 tvg-id="1118744" tvg-name="Miami Heat vs Cleveland Cavaliers @ Dec 10 7:30 PM :NBA  06" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Miami Heat vs Cleveland Cavaliers @ Dec 10 7:30 PM :NBA  06
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118744_
-#EXTINF:-1 tvg-id="1118745" tvg-name=":NBA  07" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  07
+#EXTINF:-1 tvg-id="1118745" tvg-name="Milwaukee Bucks vs Toronto Raptors @ Dec 10 8:00 PM :NBA  07" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Milwaukee Bucks vs Toronto Raptors @ Dec 10 8:00 PM :NBA  07
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118745_
-#EXTINF:-1 tvg-id="1118746" tvg-name=":NBA  08" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  08
+#EXTINF:-1 tvg-id="1118746" tvg-name="Dallas Mavericks vs Portland Trail Blazers @ Dec 10 8:00 PM :NBA  08" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Dallas Mavericks vs Portland Trail Blazers @ Dec 10 8:00 PM :NBA  08
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118746_
-#EXTINF:-1 tvg-id="1118747" tvg-name=":NBA  09" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  09
+#EXTINF:-1 tvg-id="1118747" tvg-name="Phoenix Suns vs Oklahoma City Thunder @ Dec 10 9:00 PM :NBA  09" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Phoenix Suns vs Oklahoma City Thunder @ Dec 10 9:00 PM :NBA  09
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118747_
-#EXTINF:-1 tvg-id="1118748" tvg-name=":NBA  10" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  10
+#EXTINF:-1 tvg-id="1118748" tvg-name="Golden State Warriors vs Denver Nuggets @ Dec 10 10:00 PM :NBA  10" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Golden State Warriors vs Denver Nuggets @ Dec 10 10:00 PM :NBA  10
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118748_
-#EXTINF:-1 tvg-id="1118749" tvg-name=":NBA  11" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  11
+#EXTINF:-1 tvg-id="1118749" tvg-name="Los Angeles Lakers vs Utah Jazz  @ Dec 10 10:00 PM :NBA  11" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Los Angeles Lakers vs Utah Jazz  @ Dec 10 10:00 PM :NBA  11
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118749_
-#EXTINF:-1 tvg-id="1118750" tvg-name=":NBA  12" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  12
+#EXTINF:-1 tvg-id="1118750" tvg-name="Sacramento Kings vs Minnesota Timberwolves @ Dec 10 10:00 PM :NBA  12" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Sacramento Kings vs Minnesota Timberwolves @ Dec 10 10:00 PM :NBA  12
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118750_
@@ -42239,35 +42239,35 @@ http://localhost/ch/569229_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/569228_
-#EXTINF:-1 tvg-id="1120139" tvg-name="NHL | 01 - 7pm Oilers @ Sabres" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 01 - 7pm Oilers @ Sabres
+#EXTINF:-1 tvg-id="1120139" tvg-name="NHL | 01 - 7pm Rangers @ Red Wings" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 01 - 7pm Rangers @ Red Wings
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1120139_
-#EXTINF:-1 tvg-id="1120140" tvg-name="NHL | 02 - 7pm Ducks @ Canadiens" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 02 - 7pm Ducks @ Canadiens
+#EXTINF:-1 tvg-id="1120140" tvg-name="NHL | 02 - 7pm Flames @ Flyers" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 02 - 7pm Flames @ Flyers
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1120140_
-#EXTINF:-1 tvg-id="1120141" tvg-name="NHL | 03 - 7pm Golden Knights @ Senators" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 03 - 7pm Golden Knights @ Senators
+#EXTINF:-1 tvg-id="1120141" tvg-name="NHL | 03 - 7pm Islanders @ Hurricanes" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 03 - 7pm Islanders @ Hurricanes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1120141_
-#EXTINF:-1 tvg-id="1120142" tvg-name="NHL | 04 - 7pm Bruins @ Lightning" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 04 - 7pm Bruins @ Lightning
+#EXTINF:-1 tvg-id="1120142" tvg-name="NHL | 04 - 10pm Kings @ Sharks" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 04 - 10pm Kings @ Sharks
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1120142_
-#EXTINF:-1 tvg-id="1120143" tvg-name="NHL | 05 - 7pm Penguins @ Panthers" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 05 - 7pm Penguins @ Panthers
+#EXTINF:-1 tvg-id="1120143" tvg-name="NHL | 05 -" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 05 -
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1120143_
-#EXTINF:-1 tvg-id="1120144" tvg-name="NHL | 06 - 7pm Flames @ Islanders" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 06 - 7pm Flames @ Islanders
+#EXTINF:-1 tvg-id="1120144" tvg-name="NHL | 06 -" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 06 -
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1120144_
-#EXTINF:-1 tvg-id="1120145" tvg-name="NHL | 07 - 7pm Wild @ Blue Jackets" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 07 - 7pm Wild @ Blue Jackets
+#EXTINF:-1 tvg-id="1120145" tvg-name="NHL | 07 -" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 07 -
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1120145_
-#EXTINF:-1 tvg-id="1120146" tvg-name="NHL | 08 - 7pm Blackhawks @ Jets" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 08 - 7pm Blackhawks @ Jets
+#EXTINF:-1 tvg-id="1120146" tvg-name="NHL | 08 -" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 08 -
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1120146_
