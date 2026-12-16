@@ -191,10 +191,6 @@ http://localhost/ch/895005_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/2521353_
-#EXTINF:-1 tvg-id="2521140" tvg-name="NL┃ VIDEOLAND EEN GROTE FAMILIE HD" tvg-logo="https://cdn-1.webcatalog.io/catalog/videoland/videoland-social-preview.png?v=1794789021134" group-title="NL┃ OD VIDEOLAND",NL┃ VIDEOLAND EEN GROTE FAMILIE HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/2521140_
 #EXTINF:-1 tvg-id="2521139" tvg-name="NL┃ VIDEOLAND SLEEPERS HD" tvg-logo="https://cdn-1.webcatalog.io/catalog/videoland/videoland-social-preview.png?v=1794789021134" group-title="NL┃ OD VIDEOLAND",NL┃ VIDEOLAND SLEEPERS HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
@@ -219,22 +215,10 @@ http://localhost/ch/2521135_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/2521134_
-#EXTINF:-1 tvg-id="2521108" tvg-name="NL┃ VIDEOLAND DE AUGURKENKONING HD" tvg-logo="https://cdn-1.webcatalog.io/catalog/videoland/videoland-social-preview.png?v=1794789021134" group-title="NL┃ OD VIDEOLAND",NL┃ VIDEOLAND DE AUGURKENKONING HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/2521108_
 #EXTINF:-1 tvg-id="2521107" tvg-name="NL┃ VIDEOLAND KEES VAN DER SPEK ONTMASKERT HD" tvg-logo="https://cdn-1.webcatalog.io/catalog/videoland/videoland-social-preview.png?v=1794789021134" group-title="NL┃ OD VIDEOLAND",NL┃ VIDEOLAND KEES VAN DER SPEK ONTMASKERT HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/2521107_
-#EXTINF:-1 tvg-id="2521080" tvg-name="NL┃ VIDEOLAND ZEEMAN CONFRONTEERT HD" tvg-logo="https://cdn-1.webcatalog.io/catalog/videoland/videoland-social-preview.png?v=1794789021134" group-title="NL┃ OD VIDEOLAND",NL┃ VIDEOLAND ZEEMAN CONFRONTEERT HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/2521080_
-#EXTINF:-1 tvg-id="2521079" tvg-name="NL┃ VIDEOLAND WINTER VOL LIEFDE HD" tvg-logo="https://cdn-1.webcatalog.io/catalog/videoland/videoland-social-preview.png?v=1794789021134" group-title="NL┃ OD VIDEOLAND",NL┃ VIDEOLAND WINTER VOL LIEFDE HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/2521079_
 #EXTINF:-1 tvg-id="2521074" tvg-name="NL┃ VIDEOLAND SCHEVENINGEN DAG EN NACHT HD" tvg-logo="https://cdn-1.webcatalog.io/catalog/videoland/videoland-social-preview.png?v=1794789021134" group-title="NL┃ OD VIDEOLAND",NL┃ VIDEOLAND SCHEVENINGEN DAG EN NACHT HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
@@ -42023,51 +42007,51 @@ http://localhost/ch/1365359_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1365360_
-#EXTINF:-1 tvg-id="1118739" tvg-name="Cleveland Cavaliers vs San Antonio Spurs @ Dec 15 8:00 PM :NBA  01" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Cleveland Cavaliers vs San Antonio Spurs @ Dec 15 8:00 PM :NBA  01
+#EXTINF:-1 tvg-id="1118739" tvg-name="Boston Celtics vs Washington Wizards @ Dec 16 7:00 PM :NBA  01" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Boston Celtics vs Washington Wizards @ Dec 16 7:00 PM :NBA  01
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118739_
-#EXTINF:-1 tvg-id="1118740" tvg-name="Portland Trail Blazers vs Denver Nuggets @ Dec 15 11:00 PM :NBA  02" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Portland Trail Blazers vs Denver Nuggets @ Dec 15 11:00 PM :NBA  02
+#EXTINF:-1 tvg-id="1118740" tvg-name="Charlotte Hornets vs LA Clippers @ Dec 16 7:00 PM :NBA  02" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Charlotte Hornets vs LA Clippers @ Dec 16 7:00 PM :NBA  02
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118740_
-#EXTINF:-1 tvg-id="1118741" tvg-name=":NBA  03" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  03
+#EXTINF:-1 tvg-id="1118741" tvg-name="Detroit Pistons vs Phoenix Suns @ Dec 16 7:00 PM :NBA  03" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Detroit Pistons vs Phoenix Suns @ Dec 16 7:00 PM :NBA  03
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118741_
-#EXTINF:-1 tvg-id="1118742" tvg-name=":NBA  04" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  04
+#EXTINF:-1 tvg-id="1118742" tvg-name="Indiana Pacers vs Golden State Warriors @ Dec 16 7:00 PM :NBA  04" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Indiana Pacers vs Golden State Warriors @ Dec 16 7:00 PM :NBA  04
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118742_
-#EXTINF:-1 tvg-id="1118743" tvg-name=":NBA  05" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  05
+#EXTINF:-1 tvg-id="1118743" tvg-name="Orlando Magic vs Cleveland Cavaliers @ Dec 16 7:00 PM :NBA  05" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Orlando Magic vs Cleveland Cavaliers @ Dec 16 7:00 PM :NBA  05
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118743_
-#EXTINF:-1 tvg-id="1118744" tvg-name=":NBA  06" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  06
+#EXTINF:-1 tvg-id="1118744" tvg-name="Brooklyn Nets vs Dallas Mavericks @ Dec 16 7:30 PM :NBA  06" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Brooklyn Nets vs Dallas Mavericks @ Dec 16 7:30 PM :NBA  06
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118744_
-#EXTINF:-1 tvg-id="1118745" tvg-name=":NBA  07" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  07
+#EXTINF:-1 tvg-id="1118745" tvg-name="Toronto Raptors vs San Antonio Spurs @ Dec 16 7:30 PM :NBA  07" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Toronto Raptors vs San Antonio Spurs @ Dec 16 7:30 PM :NBA  07
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118745_
-#EXTINF:-1 tvg-id="1118746" tvg-name=":NBA  08" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  08
+#EXTINF:-1 tvg-id="1118746" tvg-name="Chicago Bulls vs Utah Jazz @ Dec 16 8:00 PM :NBA  08" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Chicago Bulls vs Utah Jazz @ Dec 16 8:00 PM :NBA  08
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118746_
-#EXTINF:-1 tvg-id="1118747" tvg-name=":NBA  09" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  09
+#EXTINF:-1 tvg-id="1118747" tvg-name="Memphis Grizzlies vs Miami Heat @ Dec 16 8:00 PM :NBA  09" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Memphis Grizzlies vs Miami Heat @ Dec 16 8:00 PM :NBA  09
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118747_
-#EXTINF:-1 tvg-id="1118748" tvg-name=":NBA  10" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  10
+#EXTINF:-1 tvg-id="1118748" tvg-name="New Orleans Pelicans vs New York Knicks @ Dec 16 8:00 PM :NBA  10" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",New Orleans Pelicans vs New York Knicks @ Dec 16 8:00 PM :NBA  10
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118748_
-#EXTINF:-1 tvg-id="1118749" tvg-name=":NBA  11" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  11
+#EXTINF:-1 tvg-id="1118749" tvg-name="Oklahoma City Thunder vs Sacramento Kings @ Dec 16 8:00 PM :NBA  11" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Oklahoma City Thunder vs Sacramento Kings @ Dec 16 8:00 PM :NBA  11
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118749_
-#EXTINF:-1 tvg-id="1118750" tvg-name=":NBA  12" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  12
+#EXTINF:-1 tvg-id="1118750" tvg-name="Houston Rockets vs Milwaukee Bucks @ Dec 16 8:30 PM :NBA  12" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Houston Rockets vs Milwaukee Bucks @ Dec 16 8:30 PM :NBA  12
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118750_
