@@ -7139,7 +7139,7 @@ http://localhost/ch/2455418_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141382_
-#EXTINF:-1 tvg-id="1141417" tvg-name="LIVE EVENT 01 - 8:30am ONE Friday Fights 183 Jaradchai v Bosi" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 01 - 8:30am ONE Friday Fights 183 Jaradchai v Bosi
+#EXTINF:-1 tvg-id="1141417" tvg-name="LIVE EVENT 01 - NO EVENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 01 - NO EVENT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141417_
@@ -42603,11 +42603,11 @@ http://localhost/ch/1947415_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1947416_
-#EXTINF:-1 tvg-id="861349" tvg-name="MLB 01 |  Brewers x Rays start:2026-10-28 00:00:00 stop:2026-10-28 07:13:20" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f6f536fad7243695.png" group-title="USA┃ MLB PPV",MLB 01 |  Brewers x Rays start:2026-10-28 00:00:00 stop:2026-10-28 07:13:20
+#EXTINF:-1 tvg-id="861349" tvg-name="MLB 01 |" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f6f536fad7243695.png" group-title="USA┃ MLB PPV",MLB 01 |
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/861349_
-#EXTINF:-1 tvg-id="861348" tvg-name="MLB 02 : Brewers x Dodgers start:2026-10-16 01:00:00 stop:2026-10-16 08:13:20" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f6f536fad7243695.png" group-title="USA┃ MLB PPV",MLB 02 : Brewers x Dodgers start:2026-10-16 01:00:00 stop:2026-10-16 08:13:20
+#EXTINF:-1 tvg-id="861348" tvg-name="MLB 02 :" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f6f536fad7243695.png" group-title="USA┃ MLB PPV",MLB 02 :
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/861348_
