@@ -7179,11 +7179,11 @@ http://localhost/ch/1141409_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141408_
-#EXTINF:-1 tvg-id="1141407" tvg-name="LIVE EVENT 11 - 11pm GCW Highest In The Room" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 11 - 11pm GCW Highest In The Room
+#EXTINF:-1 tvg-id="1141407" tvg-name="LIVE EVENT 11 - NO EVENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 11 - NO EVENT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141407_
-#EXTINF:-1 tvg-id="1141406" tvg-name="LIVE EVENT 12 - 11:30pm Pancrase 369" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 12 - 11:30pm Pancrase 369
+#EXTINF:-1 tvg-id="1141406" tvg-name="LIVE EVENT 12 - NO EVENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 12 - NO EVENT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141406_
@@ -24483,7 +24483,7 @@ http://localhost/ch/941581_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/941580_
-#EXTINF:-1 tvg-id="1987629" tvg-name="D+ FR 01|  Spanish LALIGA - Celta Vigo - Atlético de Madrid (2026-12-20 14:50:00)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b93b4653a9de80e1.png" group-title="FR┃ DISNEY+ SPORT PPV",D+ FR 01|  Spanish LALIGA - Celta Vigo - Atlético de Madrid (2026-12-20 14:50:00)
+#EXTINF:-1 tvg-id="1987629" tvg-name="D+ FR 01|  NCAA Women's Basketball - Charleston Southern vs. Florida (2026-12-20 16:50:00)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b93b4653a9de80e1.png" group-title="FR┃ DISNEY+ SPORT PPV",D+ FR 01|  NCAA Women's Basketball - Charleston Southern vs. Florida (2026-12-20 16:50:00)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1987629_
