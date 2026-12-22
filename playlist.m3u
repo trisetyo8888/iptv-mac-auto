@@ -41655,19 +41655,19 @@ http://localhost/ch/860850_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/860851_
-#EXTINF:-1 tvg-id="860849" tvg-name="NFL   | 4k -" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_423635335128c444.png" group-title="USA┃ NFL GAME PASS EVENT",NFL   | 4k -
+#EXTINF:-1 tvg-id="860849" tvg-name="NFL   | 4k - TNF 8:15pm Texans at Eagles" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_423635335128c444.png" group-title="USA┃ NFL GAME PASS EVENT",NFL   | 4k - TNF 8:15pm Texans at Eagles
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/860849_
-#EXTINF:-1 tvg-id="860848" tvg-name="NFL  | 01 -" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_423635335128c444.png" group-title="USA┃ NFL GAME PASS EVENT",NFL  | 01 -
+#EXTINF:-1 tvg-id="860848" tvg-name="NFL  | 01 - TNF 8:15pm Texans at Eagles" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_423635335128c444.png" group-title="USA┃ NFL GAME PASS EVENT",NFL  | 01 - TNF 8:15pm Texans at Eagles
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/860848_
-#EXTINF:-1 tvg-id="860847" tvg-name="NFL  | 02 -" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_423635335128c444.png" group-title="USA┃ NFL GAME PASS EVENT",NFL  | 02 -
+#EXTINF:-1 tvg-id="860847" tvg-name="NFL  | 02 - 12/25 1pm Packers at Bears" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_423635335128c444.png" group-title="USA┃ NFL GAME PASS EVENT",NFL  | 02 - 12/25 1pm Packers at Bears
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/860847_
-#EXTINF:-1 tvg-id="860846" tvg-name="NFL  | 03 -" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_423635335128c444.png" group-title="USA┃ NFL GAME PASS EVENT",NFL  | 03 -
+#EXTINF:-1 tvg-id="860846" tvg-name="NFL  | 03 - 12/25 4:30pm Bills at Broncos" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_423635335128c444.png" group-title="USA┃ NFL GAME PASS EVENT",NFL  | 03 - 12/25 4:30pm Bills at Broncos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/860846_
@@ -42255,11 +42255,11 @@ http://localhost/ch/569229_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/569228_
-#EXTINF:-1 tvg-id="1120139" tvg-name="NHL | 01 - 8am Senators @ Blackhawks" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 01 - 8am Senators @ Blackhawks
+#EXTINF:-1 tvg-id="1120139" tvg-name="NHL 01: 7pm Blues @ Lightning" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL 01: 7pm Blues @ Lightning
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1120139_
-#EXTINF:-1 tvg-id="1120140" tvg-name="NHL | 02 - 7pm Blues @ Lightning" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 02 - 7pm Blues @ Lightning
+#EXTINF:-1 tvg-id="1120140" tvg-name="NHL | 02 - 7pm Bruins @ Islanders" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" group-title="USA┃ NHL PPV VIP",NHL | 02 - 7pm Bruins @ Islanders
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1120140_
